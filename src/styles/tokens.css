@@ -95,6 +95,7 @@
   --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 690;                 /* Fronda signature variable weight */
+  --weight-heading: calc(var(--weight-bold) - 100);
   --weight-wordmark: 760;
 
   --leading-display: 0.95;

@@ -39,7 +39,7 @@ export function Footer() {
 
           {/* Services Column (All 8 categories) */}
           <nav aria-label="Services">
-            <h2 className="text-[var(--text-sm)] font-semibold text-[var(--color-accent-on-dark)] tracking-normal mb-4">
+            <h2 className="text-[var(--text-sm)] font-medium text-[var(--color-accent-on-dark)] tracking-normal mb-4">
               Services
             </h2>
             <ul role="list" className="m-0 p-0 list-none space-y-2">
@@ -59,7 +59,7 @@ export function Footer() {
 
           {/* Company Links Column */}
           <nav aria-label="Company">
-            <h2 className="text-[var(--text-sm)] font-semibold text-[var(--color-accent-on-dark)] tracking-normal mb-4">
+            <h2 className="text-[var(--text-sm)] font-medium text-[var(--color-accent-on-dark)] tracking-normal mb-4">
               Company
             </h2>
             <ul role="list" className="m-0 p-0 list-none space-y-2">
@@ -79,7 +79,7 @@ export function Footer() {
 
           {/* Contact, License & Social Column */}
           <div>
-            <h2 className="text-[var(--text-sm)] font-semibold text-[var(--color-accent-on-dark)] tracking-normal mb-4">
+            <h2 className="text-[var(--text-sm)] font-medium text-[var(--color-accent-on-dark)] tracking-normal mb-4">
               Contact
             </h2>
             <ul role="list" className="m-0 p-0 list-none space-y-3 text-[0.92rem] text-[var(--color-muted-on-dark)]">

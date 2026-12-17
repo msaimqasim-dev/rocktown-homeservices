@@ -53,7 +53,10 @@ function QuickBookingCard({ compact = false }: { compact?: boolean }) {
         <span className="w-11 h-11 rounded-full bg-[var(--color-accent-soft)] text-[var(--color-dark)] grid place-items-center mb-3">
           <CheckCircle2 className="w-6 h-6 text-[var(--color-accent-text)]" strokeWidth={2} />
         </span>
-        <h2 className="text-xl tracking-[-0.03em] leading-tight" style={{ fontWeight: 690 }}>
+        <h2
+          className="text-xl tracking-[-0.03em] leading-tight"
+          style={{ fontWeight: 'var(--weight-heading)' }}
+        >
           Request Received
         </h2>
         <p className="text-sm text-[var(--color-muted)] mt-2 leading-relaxed">
@@ -98,7 +101,7 @@ function QuickBookingCard({ compact = false }: { compact?: boolean }) {
           <h2
             id={compact ? 'hero-form-heading-desktop' : 'hero-form-heading-mobile'}
             className="text-[1.2rem] sm:text-[1.3rem] leading-[1.12] tracking-[-0.03em] text-[var(--color-dark)]"
-            style={{ fontWeight: 690 }}
+            style={{ fontWeight: 'var(--weight-heading)' }}
           >
             Request a Service Visit
           </h2>
@@ -271,7 +274,7 @@ export function HeroSection() {
                 fontSize: 'var(--text-hero)',
                 lineHeight: 'var(--leading-display)',
                 letterSpacing: 'var(--tracking-display)',
-                fontWeight: 690,
+                fontWeight: 'var(--weight-heading)',
                 textWrap: 'unset',
               }}
             >
