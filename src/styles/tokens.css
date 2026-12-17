@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Rock Town Home Services — Centralized Design Tokens
+   Derived from the Fronda design system hierarchy, geometry, typography,
+   spacing, and motion tokens, customized with Rock Town's brand palette.
+   Extendable across future inner pages (services, areas, about, booking).
+   ========================================================================== */
+
+:root {
+  /* ---- Core Brand Colors ---- */
+  --rt-color-forest: #124115;         /* Primary forest green */
+  --rt-color-gold: #be8321;           /* Accent gold */
+  --rt-color-cream: #fdf9f1;          /* Primary cream background */
+  --rt-color-gold-dark: #8c5f12;      /* Dark gold for small accent text on cream/white (>= 5.3:1) */
+
+  /* ---- Semantic Surface & Ink Hierarchy (Fronda-matched) ---- */
+  --color-dark: var(--rt-color-forest);
+  --color-dark-deep: #0b290d;         /* Deeper forest green for scrims & layered shadows */
+  --color-pine: #1b4f1f;              /* Lifted forest green for dark hover & dark cards */
+  --color-pine-soft: #1f5923;         /* Subtle border/surface highlight on dark */
+  --color-light: var(--rt-color-cream);
+  --color-white: #ffffff;
+  --color-tint: #ece8dc;              /* Warm stone-sage surface tint (Fronda #dfe7d6 analog) */
+  --color-tint-strong: #e3ded0;
+
+  --color-accent: var(--rt-color-gold);
+  --color-accent-hover: #d0952f;      /* Warm lifted gold on hover (6.55:1 with accent-ink) */
+  --color-accent-ink: #081c09;        /* Accessible deep forest ink on solid gold (5.47:1) */
+  --color-accent-text: var(--rt-color-gold-dark); /* Small accent text on cream/white */
+  --color-accent-text-tint: #754e0c;  /* Small accent text on --color-tint (6.01:1) */
+  --color-accent-on-dark: #e3b258;    /* Warm light gold for small text/icons on dark green (6.01:1) */
+  --color-accent-soft: #f5e9d4;       /* Soft gold halo for circular icon badges */
+
+  --color-muted: #3f5b40;             /* Body muted copy on cream (7.19:1) & tint (6.16:1) */
+  --color-muted-soft: #4e694f;
+  --color-muted-on-dark: #cdd5c8;     /* Body muted copy on dark green (7.48:1) */
+  --color-placeholder: #5a705b;
+
+  /* ---- Hairlines & Borders ---- */
+  --color-line: rgba(18, 65, 21, 0.13);
+  --color-line-strong: rgba(18, 65, 21, 0.24);
+  --color-line-on-dark: rgba(253, 249, 241, 0.16);
+  --color-line-on-dark-strong: rgba(253, 249, 241, 0.3);
+  --color-quote-line-strong: rgba(18, 65, 21, 0.22);
+
+  /* ---- Glass & Scrims ---- */
+  --color-nav-surface: rgba(253, 249, 241, 0.84);
+  --color-nav-border: rgba(255, 255, 255, 0.62);
+  --color-glass-14: rgba(255, 255, 255, 0.14);
+  --color-glass-26: rgba(255, 255, 255, 0.26);
+  --color-glass-34: rgba(255, 255, 255, 0.34);
+  --color-chip-surface: rgba(255, 255, 255, 0.92);
+  --color-stripe-tone: rgba(255, 255, 255, 0.016);
+  --color-focus-halo: rgba(190, 131, 33, 0.42);
+  --color-status-halo: rgba(190, 131, 33, 0.42);
+
+  /* ---- Shadows (Fronda-matched offsets & soft spread) ---- */
+  --shadow-sm: 0 1px 2px rgba(11, 41, 13, 0.06), 0 6px 16px -8px rgba(11, 41, 13, 0.13);
+  --shadow-md: 0 16px 36px -16px rgba(11, 41, 13, 0.28);
+  --shadow-lg: 0 40px 80px -32px rgba(11, 41, 13, 0.42);
+
+  /* ---- Typography (Fronda exact family & fluid scale) ---- */
+  --font-body: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-body);
+
+  --text-xs: 0.8125rem;               /* 13px */
+  --text-sm: 0.9375rem;               /* 15px */
+  --text-base: 1.0625rem;             /* 17px — Fronda exact base */
+  --text-md: clamp(1.125rem, 1.06rem + 0.3vw, 1.3125rem);
+  --text-lg: clamp(1.3rem, 1.16rem + 0.6vw, 1.75rem);
+  --text-xl: clamp(1.6rem, 1.25rem + 1.5vw, 2.75rem);
+  --text-2xl: clamp(2.15rem, 1.45rem + 3vw, 4.25rem);
+  /* Hero H1 calibrated for Rock Town's 9-word display headline alongside the notched form */
+  --text-hero: clamp(1.78rem, 1.18rem + 2.9vw, 4.1rem);
+  --text-statement: clamp(1.5rem, 1.15rem + 1.45vw, 2.55rem);
+  --text-faq-q: clamp(1.08rem, 1rem + 0.4vw, 1.35rem);
+  --text-wordmark: clamp(4.1rem, 1rem + 19.6vw, 19.5rem);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 690;                 /* Fronda signature variable weight */
+  --weight-wordmark: 760;
+
+  --leading-display: 0.95;
+  --leading-heading: 1.02;
+  --leading-card: 1.12;
+  --leading-statement: 1.16;
+  --leading-snug: 1.2;
+  --leading-compact: 1.45;
+  --leading-prose: 1.55;
+  --leading-body: 1.6;
+
+  --tracking-wordmark: -0.065em;
+  --tracking-display: -0.045em;
+  --tracking-tight: -0.042em;
+  --tracking-compact: -0.035em;
+  --tracking-statement: -0.032em;
+  --tracking-sub: -0.03em;
+  --tracking-snug: -0.022em;
+
+  /* ---- Layout Geometry & Fluid Spacing (Fronda exact) ---- */
+  --container-max: 82rem;             /* 1312px */
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+  --container-width: min(calc(100% - 2 * var(--gutter)), var(--container-max));
+  --frame-inset: clamp(0.5rem, 0.25rem + 1vw, 0.875rem);
+  --header-h: 4rem;
+  --stripe-width: 5.5rem;
+
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: clamp(3rem, 2rem + 4vw, 5.5rem);
+  --section-space: clamp(4.5rem, 3.1rem + 5.8vw, 8.5rem);
+
+  /* ---- Border Radii ---- */
+  --radius-sm: 0.875rem;              /* 14px — form controls */
+  --radius-md: 1.25rem;               /* 20px — standard cards, photos */
+  --radius-panel: 1.5rem;             /* 24px — nav drawer, mega-menu */
+  --radius-lg: 2rem;                  /* 32px — hero frame, inset bands, form panel */
+  --radius-pill: 999px;
+  --radius-round: 50%;
+
+  /* ---- Motion (Fronda IX3 / GSAP exact curves & durations) ---- */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-curtain: cubic-bezier(0.75, 0, 0.25, 1);
+  --dur-color: 200ms;
+  --dur-move: 450ms;
+  --dur-reveal: 850ms;
+  --dur-curtain: 950ms;
+  --dur-hero-settle: 2200ms;
+}
