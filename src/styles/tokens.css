@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/fonts/manrope-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/source-sans-3-variable.woff2") format("woff2");
+}
+
 /* ==========================================================================
    Rock Town Home Services — Centralized Design Tokens
    Derived from the Fronda design system hierarchy, geometry, typography,
@@ -58,9 +74,9 @@
   --shadow-md: 0 16px 36px -16px rgba(11, 41, 13, 0.28);
   --shadow-lg: 0 40px 80px -32px rgba(11, 41, 13, 0.42);
 
-  /* ---- Typography (Fronda exact family & fluid scale) ---- */
-  --font-body: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-body);
+  /* ---- Typography ---- */
+  --font-body: "Source Sans 3", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
 
   --text-xs: 0.8125rem;               /* 13px */
   --text-sm: 0.9375rem;               /* 15px */
